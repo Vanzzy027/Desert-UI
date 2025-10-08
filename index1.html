@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1200" />
+  <title>Desserts — Desktop Shop (Stage 1 HTML)</title>
+
+  <!-- stylesheet to be provided in Stage 2 -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- placeholder for JS to be provided in Stage 3 -->
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container">
+      <h1 class="page-title">Desserts</h1>
+    </div>
+  </header>
+
+  <main class="container layout" id="main" role="main">
+    <!-- Product grid (primary content) -->
+    <section class="products" aria-label="Dessert products">
+      <div class="products-grid" role="list">
+        <!-- Product 1 -->
+        <article class="product-card" role="listitem" data-id="p1" data-price="6.5">
+          <figure class="product-media">
+            <img src="images/waffle.jpg" alt="Waffle with Berries" />
+          </figure>
+          <div class="product-body">
+            <p class="product-category">Waffle</p>
+            <h2 class="product-title">Waffle with Berries</h2>
+            <p class="product-price">$6.50</p>
+
+            <!-- Add-to-cart initial state -->
+            <div class="product-actions">
+              <button class="btn add-btn" type="button" aria-label="Add Waffle with Berries to cart">
+                <span class="icon">🛒</span>
+                <span class="label">Add to Cart</span>
+              </button>
+
+              <!-- Quantity controls (hidden initially, shown when item in cart) -->
+              <div class="qty-controls hidden" aria-hidden="true">
+                <button class="qty-decrease" type="button" aria-label="Decrease quantity">−</button>
+                <span class="qty" aria-live="polite">1</span>
+                <button class="qty-increase" type="button" aria-label="Increase quantity">+</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 2 -->
+        <article class="product-card" role="listitem" data-id="p2" data-price="7.0">
+          <figure class="product-media">
+            <img src="images/creme-brulee.jpg" alt="Vanilla Bean Crème Brûlée" />
+          </figure>
+          <div class="product-body">
+            <p class="product-category">Crème Brûlée</p>
+            <h2 class="product-title">Vanilla Bean Crème Brûlée</h2>
+            <p class="product-price">$7.00</p>
+
+            <div class="product-actions">
+              <button class="btn add-btn" type="button" aria-label="Add Crème Brûlée to cart">
+                <span class="icon">🛒</span>
+                <span class="label">Add to Cart</span>
+              </button>
+
+              <div class="qty-controls hidden" aria-hidden="true">
+                <button class="qty-decrease" type="button" aria-label="Decrease quantity">−</button>
+                <span class="qty" aria-live="polite">1</span>
+                <button class="qty-increase" type="button" aria-label="Increase quantity">+</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 3 -->
+        <article class="product-card" role="listitem" data-id="p3" data-price="8.0">
+          <figure class="product-media">
+            <img src="images/macaron.jpg" alt="Macaron Mix of Five" />
+          </figure>
+          <div class="product-body">
+            <p class="product-category">Macaron</p>
+            <h2 class="product-title">Macaron Mix of Five</h2>
+            <p class="product-price">$8.00</p>
+
+            <div class="product-actions">
+              <button class="btn add-btn" type="button" aria-label="Add Macaron Mix to cart">
+                <span class="icon">🛒</span>
+                <span class="label">Add to Cart</span>
+              </button>
+
+              <div class="qty-controls hidden" aria-hidden="true">
+                <button class="qty-decrease" type="button" aria-label="Decrease quantity">−</button>
+                <span class="qty" aria-live="polite">1</span>
+                <button class="qty-increase" type="button" aria-label="Increase quantity">+</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 4 -->
+        <article class="product-card" role="listitem" data-id="p4" data-price="5.5">
+          <figure class="product-media">
+            <img src="images/tiramisu.jpg" alt="Classic Tiramisu" />
+          </figure>
+          <div class="product-body">
+            <p class="product-category">Tiramisu</p>
+            <h2 class="product-title">Classic Tiramisu</h2>
+            <p class="product-price">$5.50</p>
+
+            <div class="product-actions">
+              <button class="btn add-btn" type="button" aria-label="Add Classic Tiramisu to cart">
+                <span class="icon">🛒</span>
+                <span class="label">Add to Cart</span>
+              </button>
+
+              <div class="qty-controls hidden" aria-hidden="true">
+                <button class="qty-decrease" type="button" aria-label="Decrease quantity">−</button>
+                <span class="qty" aria-live="polite">1</span>
+                <button class="qty-increase" type="button" aria-label="Increase quantity">+</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 5 -->
+        <article class="product-card" role="listitem" data-id="p5" data-price="4.0">
+          <figure class="product-media">
+            <img src="images/baklava.jpg" alt="Pistachio Baklava" />
+          </figure>
+          <div class="product-body">
+            <p class="product-category">Baklava</p>
+            <h2 class="product-title">Pistachio Baklava</h2>
+            <p class="product-price">$4.00</p>
+
+            <div class="product-actions">
+              <button class="btn add-btn" type="button" aria-label="Add Pistachio Baklava to cart">
+                <span class="icon">🛒</span>
+                <span class="label">Add to Cart</span>
+              </button>
+
+              <div class="qty-controls hidden" aria-hidden="true">
+                <button class="qty-decrease" type="button" aria-label="Decrease quantity">−</button>
+                <span class="qty" aria-live="polite">1</span>
+                <button class="qty-increase" type="button" aria-label="Increase quantity">+</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 6 -->
+        <article class="product-card" role="listitem" data-id="p6" data-price="5.0">
+          <figure class="product-media">
+            <img src="images/lemon-pie.jpg" alt="Lemon Meringue Pie" />
+          </figure>
+          <div class="product-body">
+            <p class="product-category">Pie</p>
+            <h2 class="product-title">Lemon Meringue Pie</h2>
+            <p class="product-price">$5.00</p>
+
+            <div class="product-actions">
+              <button class="btn add-btn" type="button" aria-label="Add Lemon Meringue Pie to cart">
+                <span class="icon">🛒</span>
+                <span class="label">Add to Cart</span>
+              </button>
+
+              <div class="qty-controls hidden" aria-hidden="true">
+                <button class="qty-decrease" type="button" aria-label="Decrease quantity">−</button>
+                <span class="qty" aria-live="polite">1</span>
+                <button class="qty-increase" type="button" aria-label="Increase quantity">+</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 7 -->
+        <article class="product-card" role="listitem" data-id="p7" data-price="4.5">
+          <figure class="product-media">
+            <img src="images/red-velvet.jpg" alt="Red Velvet Cake" />
+          </figure>
+          <div class="product-body">
+            <p class="product-category">Cake</p>
+            <h2 class="product-title">Red Velvet Cake</h2>
+            <p class="product-price">$4.50</p>
+
+            <div class="product-actions">
+              <button class="btn add-btn" type="button" aria-label="Add Red Velvet Cake to cart">
+                <span class="icon">🛒</span>
+                <span class="label">Add to Cart</span>
+              </button>
+
+              <div class="qty-controls hidden" aria-hidden="true">
+                <button class="qty-decrease" type="button" aria-label="Decrease quantity">−</button>
+                <span class="qty" aria-live="polite">1</span>
+                <button class="qty-increase" type="button" aria-label="Increase quantity">+</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 8 -->
+        <article class="product-card" role="listitem" data-id="p8" data-price="5.5">
+          <figure class="product-media">
+            <img src="images/brownie.jpg" alt="Salted Caramel Brownie" />
+          </figure>
+          <div class="product-body">
+            <p class="product-category">Brownie</p>
+            <h2 class="product-title">Salted Caramel Brownie</h2>
+            <p class="product-price">$5.50</p>
+
+            <div class="product-actions">
+              <button class="btn add-btn" type="button" aria-label="Add Salted Caramel Brownie to cart">
+                <span class="icon">🛒</span>
+                <span class="label">Add to Cart</span>
+              </button>
+
+              <div class="qty-controls hidden" aria-hidden="true">
+                <button class="qty-decrease" type="button" aria-label="Decrease quantity">−</button>
+                <span class="qty" aria-live="polite">1</span>
+                <button class="qty-increase" type="button" aria-label="Increase quantity">+</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 9 -->
+        <article class="product-card" role="listitem" data-id="p9" data-price="6.5">
+          <figure class="product-media">
+            <img src="images/panna-cotta.jpg" alt="Vanilla Panna Cotta" />
+          </figure>
+          <div class="product-body">
+            <p class="product-category">Panna Cotta</p>
+            <h2 class="product-title">Vanilla Panna Cotta</h2>
+            <p class="product-price">$6.50</p>
+
+            <div class="product-actions">
+              <button class="btn add-btn" type="button" aria-label="Add Vanilla Panna Cotta to cart">
+                <span class="icon">🛒</span>
+                <span class="label">Add to Cart</span>
+              </button>
+
+              <div class="qty-controls hidden" aria-hidden="true">
+                <button class="qty-decrease" type="button" aria-label="Decrease quantity">−</button>
+                <span class="qty" aria-live="polite">1</span>
+                <button class="qty-increase" type="button" aria-label="Increase quantity">+</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div> <!-- /.products-grid -->
+    </section>
+
+    <!-- Cart sidebar -->
+    <aside class="cart" aria-label="Shopping cart" aria-labelledby="cart-heading">
+      <div class="cart-panel">
+        <h2 id="cart-heading" class="cart-title">Your Cart <span class="cart-count">(0)</span></h2>
+
+        <!-- Empty cart placeholder -->
+        <div class="cart-empty" role="status">
+          <img class="cart-empty-illustration" src="images/cart-empty-illustration.png" alt="" aria-hidden="true" />
+          <p class="cart-empty-text">Your added items will appear here</p>
+        </div>
+
+        <!-- Cart items list (populated by JS) -->
+        <ul class="cart-items" aria-live="polite"></ul>
+
+        <!-- Cart summary -->
+        <div class="cart-summary">
+          <p class="summary-label">Order Total</p>
+          <p class="summary-amount" id="order-total">$0.00</p>
+        </div>
+
+        <!-- Confirm order button -->
+        <button class="btn confirm-btn" type="button" disabled aria-disabled="true" id="confirm-order">
+          Confirm Order
+        </button>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Order confirmation modal (hidden by default) -->
+  <div class="modal-overlay hidden" id="modal-overlay" aria-hidden="true"></div>
+
+  <div class="order-modal hidden" id="order-modal" role="dialog" aria-modal="true" aria-labelledby="order-confirmed-title" aria-hidden="true">
+    <div class="order-modal-card">
+      <div class="modal-top">
+        <span class="modal-check">✔️</span>
+        <h3 id="order-confirmed-title">Order Confirmed</h3>
+        <p class="modal-sub">We hope you enjoy your food!</p>
+      </div>
+
+      <div class="modal-body">
+        <ul class="modal-items" aria-live="polite">
+          <!-- Modal item rows will be appended here via JS -->
+        </ul>
+
+        <div class="modal-total">
+          <span>Order Total</span>
+          <strong id="modal-order-total">$0.00</strong>
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <button class="btn modal-start-new" id="start-new-order" type="button">Start New Order</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <!-- small footer area if needed -->
+    </div>
+  </footer>
+
+  <!-- NOTES:
+       - This HTML is purely semantic stage 1 structure.
+       - All .hidden elements will be controlled with CSS & JS in later stages.
+       - Product images referenced under images/*.jpg are placeholders; replace with real assets.
+  -->
+</body>
+</html>

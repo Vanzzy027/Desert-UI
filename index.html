@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product List with Cart</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+</head>
+<body>
+
+    <main class="container">
+        <section class="products-section">
+            <h1 class="section-title">Desserts</h1>
+            
+            <div class="product-grid" id="product-grid">
+                
+                <div class="product-card" data-name="Waffle with Berries" data-price="6.50" data-category="Waffle">
+                    <div class="product-image-container">
+                        <img src="./assets/images/image-waffle-with-berries.jpg" alt="Waffle with Berries" class="product-image">
+                        
+                        <div class="add-to-cart-widget initial-state">
+                            <button class="add-to-cart-btn" data-product-name="Waffle with Berries">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 10 10" fill="none">
+                                    <path d="M6.33333 4.5H9.16667V5.5H6.33333V9H4.16667V5.5H1.33333V4.5H4.16667V1H6.33333V4.5Z" fill="#2C2C2C"/>
+                                </svg>
+                                <span>Add to Cart</span>
+                            </button>
+                        </div>
+
+                        <div class="quantity-control-widget hidden">
+                            <button class="decrement-btn" data-product-name="Waffle with Berries">-</button>
+                            <span class="product-quantity" data-product-name="Waffle with Berries">0</span>
+                            <button class="increment-btn" data-product-name="Waffle with Berries">+</button>
+                        </div>
+                    </div>
+                    <p class="product-category">Waffle</p>
+                    <h2 class="product-name">Waffle with Berries</h2>
+                    <p class="product-price">$6.50</p>
+                </div>
+                
+                <div class="product-card" data-name="Vanilla Bean Crème Brûlée" data-price="7.00" data-category="Crème Brûlée">
+                    <div class="product-image-container">
+                        <img src="./assets/images/image-vanilla-bean-creme-brulee.jpg" alt="Vanilla Bean Crème Brûlée" class="product-image">
+                        <div class="add-to-cart-widget initial-state">
+                            <button class="add-to-cart-btn" data-product-name="Vanilla Bean Crème Brûlée">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M6.33333 4.5H9.16667V5.5H6.33333V9H4.16667V5.5H1.33333V4.5H4.16667V1H6.33333V4.5Z" fill="#2C2C2C"/></svg>
+                                <span>Add to Cart</span>
+                            </button>
+                        </div>
+                        <div class="quantity-control-widget hidden">
+                            <button class="decrement-btn" data-product-name="Vanilla Bean Crème Brûlée">-</button>
+                            <span class="product-quantity" data-product-name="Vanilla Bean Crème Brûlée">0</span>
+                            <button class="increment-btn" data-product-name="Vanilla Bean Crème Brûlée">+</button>
+                        </div>
+                    </div>
+                    <p class="product-category">Crème Brûlée</p>
+                    <h2 class="product-name">Vanilla Bean Crème Brûlée</h2>
+                    <p class="product-price">$7.00</p>
+                </div>
+
+                <div class="product-card" data-name="Macaron Mix of Five" data-price="8.00" data-category="Macaron">
+                    <div class="product-image-container">
+                        <img src="./assets/images/image-macaron-mix-of-five.jpg" alt="Macaron Mix of Five" class="product-image">
+                        <div class="add-to-cart-widget initial-state">
+                            <button class="add-to-cart-btn" data-product-name="Macaron Mix of Five">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M6.33333 4.5H9.16667V5.5H6.33333V9H4.16667V5.5H1.33333V4.5H4.16667V1H6.33333V4.5Z" fill="#2C2C2C"/></svg>
+                                <span>Add to Cart</span>
+                            </button>
+                        </div>
+                        <div class="quantity-control-widget hidden">
+                            <button class="decrement-btn" data-product-name="Macaron Mix of Five">-</button>
+                            <span class="product-quantity" data-product-name="Macaron Mix of Five">0</span>
+                            <button class="increment-btn" data-product-name="Macaron Mix of Five">+</button>
+                        </div>
+                    </div>
+                    <p class="product-category">Macaron</p>
+                    <h2 class="product-name">Macaron Mix of Five</h2>
+                    <p class="product-price">$8.00</p>
+                </div>
+
+                <div class="product-card" data-name="Classic Tiramisu" data-price="5.50" data-category="Tiramisu">
+                    <div class="product-image-container">
+                        <img src="./assets/images/image-classic-tiramisu.jpg" alt="Classic Tiramisu" class="product-image">
+                        <div class="add-to-cart-widget initial-state">
+                            <button class="add-to-cart-btn" data-product-name="Classic Tiramisu">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M6.33333 4.5H9.16667V5.5H6.33333V9H4.16667V5.5H1.33333V4.5H4.16667V1H6.33333V4.5Z" fill="#2C2C2C"/></svg>
+                                <span>Add to Cart</span>
+                            </button>
+                        </div>
+                        <div class="quantity-control-widget hidden">
+                            <button class="decrement-btn" data-product-name="Classic Tiramisu">-</button>
+                            <span class="product-quantity" data-product-name="Classic Tiramisu">0</span>
+                            <button class="increment-btn" data-product-name="Classic Tiramisu">+</button>
+                        </div>
+                    </div>
+                    <p class="product-category">Tiramisu</p>
+                    <h2 class="product-name">Classic Tiramisu</h2>
+                    <p class="product-price">$5.50</p>
+                </div>
+
+                <div class="product-card" data-name="Pistachio Baklava" data-price="4.00" data-category="Baklava">
+                    <div class="product-image-container">
+                        <img src="./assets/images/image-pistachio-baklava.jpg" alt="Pistachio Baklava" class="product-image">
+                        <div class="add-to-cart-widget initial-state">
+                            <button class="add-to-cart-btn" data-product-name="Pistachio Baklava">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M6.33333 4.5H9.16667V5.5H6.33333V9H4.16667V5.5H1.33333V4.5H4.16667V1H6.33333V4.5Z" fill="#2C2C2C"/></svg>
+                                <span>Add to Cart</span>
+                            </button>
+                        </div>
+                        <div class="quantity-control-widget hidden">
+                            <button class="decrement-btn" data-product-name="Pistachio Baklava">-</button>
+                            <span class="product-quantity" data-product-name="Pistachio Baklava">0</span>
+                            <button class="increment-btn" data-product-name="Pistachio Baklava">+</button>
+                        </div>
+                    </div>
+                    <p class="product-category">Baklava</p>
+                    <h2 class="product-name">Pistachio Baklava</h2>
+                    <p class="product-price">$4.00</p>
+                </div>
+
+                <div class="product-card" data-name="Lemon Meringue Pie" data-price="5.00" data-category="Pie">
+                    <div class="product-image-container">
+                        <img src="./assets/images/image-lemon-meringue-pie.jpg" alt="Lemon Meringue Pie" class="product-image">
+                        <div class="add-to-cart-widget initial-state">
+                            <button class="add-to-cart-btn" data-product-name="Lemon Meringue Pie">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M6.33333 4.5H9.16667V5.5H6.33333V9H4.16667V5.5H1.33333V4.5H4.16667V1H6.33333V4.5Z" fill="#2C2C2C"/></svg>
+                                <span>Add to Cart</span>
+                            </button>
+                        </div>
+                        <div class="quantity-control-widget hidden">
+                            <button class="decrement-btn" data-product-name="Lemon Meringue Pie">-</button>
+                            <span class="product-quantity" data-product-name="Lemon Meringue Pie">0</span>
+                            <button class="increment-btn" data-product-name="Lemon Meringue Pie">+</button>
+                        </div>
+                    </div>
+                    <p class="product-category">Pie</p>
+                    <h2 class="product-name">Lemon Meringue Pie</h2>
+                    <p class="product-price">$5.00</p>
+                </div>
+                
+                <div class="product-card" data-name="Red Velvet Cake" data-price="4.50" data-category="Cake">
+                    <div class="product-image-container">
+                        <img src="./assets/images/image-red-velvet-cake.jpg" alt="Red Velvet Cake" class="product-image">
+                        <div class="add-to-cart-widget initial-state">
+                            <button class="add-to-cart-btn" data-product-name="Red Velvet Cake">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M6.33333 4.5H9.16667V5.5H6.33333V9H4.16667V5.5H1.33333V4.5H4.16667V1H6.33333V4.5Z" fill="#2C2C2C"/></svg>
+                                <span>Add to Cart</span>
+                            </button>
+                        </div>
+                        <div class="quantity-control-widget hidden">
+                            <button class="decrement-btn" data-product-name="Red Velvet Cake">-</button>
+                            <span class="product-quantity" data-product-name="Red Velvet Cake">0</span>
+                            <button class="increment-btn" data-product-name="Red Velvet Cake">+</button>
+                        </div>
+                    </div>
+                    <p class="product-category">Cake</p>
+                    <h2 class="product-name">Red Velvet Cake</h2>
+                    <p class="product-price">$4.50</p>
+                </div>
+
+                <div class="product-card" data-name="Salted Caramel Brownie" data-price="4.50" data-category="Brownie">
+                    <div class="product-image-container">
+                        <img src="./assets/images/image-salted-caramel-brownie.jpg" alt="Salted Caramel Brownie" class="product-image">
+                        <div class="add-to-cart-widget initial-state">
+                            <button class="add-to-cart-btn" data-product-name="Salted Caramel Brownie">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M6.33333 4.5H9.16667V5.5H6.33333V9H4.16667V5.5H1.33333V4.5H4.16667V1H6.33333V4.5Z" fill="#2C2C2C"/></svg>
+                                <span>Add to Cart</span>
+                            </button>
+                        </div>
+                        <div class="quantity-control-widget hidden">
+                            <button class="decrement-btn" data-product-name="Salted Caramel Brownie">-</button>
+                            <span class="product-quantity" data-product-name="Salted Caramel Brownie">0</span>
+                            <button class="increment-btn" data-product-name="Salted Caramel Brownie">+</button>
+                        </div>
+                    </div>
+                    <p class="product-category">Brownie</p>
+                    <h2 class="product-name">Salted Caramel Brownie</h2>
+                    <p class="product-price">$4.50</p>
+                </div>
+                
+                <div class="product-card" data-name="Vanilla Panna Cotta" data-price="6.50" data-category="Panna Cotta">
+                    <div class="product-image-container">
+                        <img src="./assets/images/image-vanilla-panna-cotta.jpg" alt="Vanilla Panna Cotta" class="product-image">
+                        <div class="add-to-cart-widget initial-state">
+                            <button class="add-to-cart-btn" data-product-name="Vanilla Panna Cotta">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M6.33333 4.5H9.16667V5.5H6.33333V9H4.16667V5.5H1.33333V4.5H4.16667V1H6.33333V4.5Z" fill="#2C2C2C"/></svg>
+                                <span>Add to Cart</span>
+                            </button>
+                        </div>
+                        <div class="quantity-control-widget hidden">
+                            <button class="decrement-btn" data-product-name="Vanilla Panna Cotta">-</button>
+                            <span class="product-quantity" data-product-name="Vanilla Panna Cotta">0</span>
+                            <button class="increment-btn" data-product-name="Vanilla Panna Cotta">+</button>
+                        </div>
+                    </div>
+                    <p class="product-category">Panna Cotta</p>
+                    <h2 class="product-name">Vanilla Panna Cotta</h2>
+                    <p class="product-price">$6.50</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="cart-section">
+            <div class="cart-container">
+                <h2 class="cart-title">Your Cart (<span id="cart-item-count">0</span>)</h2>
+                
+                <div class="empty-cart-state" id="empty-cart-state">
+                    <img src="./assets/images/icon-cart-empty.svg" alt="Empty Cart Icon" class="empty-cart-icon">
+                    <p>Your added items will appear here</p>
+                </div>
+
+                <div class="cart-items-list hidden" id="cart-items-list">
+                    </div>
+
+                <div class="cart-summary hidden" id="cart-summary">
+                    <div class="summary-row total-row">
+                        <p>Order Total</p>
+                        <p class="total-price" id="order-total-price">$0.00</p>
+                    </div>
+
+                    <div class="carbon-neutral-info">
+                        <img src="./assets/images/icon-carbon-neutral.svg" alt="Carbon Neutral Icon">
+                        <p>This is a **carbon-neutral** delivery</p>
+                    </div>
+
+                    <button class="confirm-order-btn" id="confirm-order-btn">Confirm Order</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="modal-overlay hidden" id="order-confirmation-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <img src="./assets/images/icon-order-confirmed.svg" alt="Order Confirmed Checkmark">
+                <h3>Order Confirmed</h3>
+                <p>We hope you enjoy your food!</p>
+            </div>
+            
+            <div class="modal-cart-details" id="modal-cart-details">
+                </div>
+
+            <div class="summary-row total-row modal-order-total-row">
+                <p>Order Total</p>
+                <p class="total-price" id="modal-order-total-price">$0.00</p>
+            </div>
+
+            <button class="start-new-order-btn" id="start-new-order-btn">Start New Order</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
